@@ -97,6 +97,8 @@ sensor:
     restore: true
     state_class: total_increasing
     device_class: energy
+    filters:
+      - throttle: ${sensor_throttle}
 
 time: # Required for total_daily_energy
   - id: the_time
