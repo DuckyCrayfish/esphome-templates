@@ -82,7 +82,7 @@ sensor:
       accuracy_decimals: 2
       filters:
         - throttle_average: ${sensor_throttle}
-  - name: "Total Daily Energy"
+  - name: "Total daily energy"
     platform: total_daily_energy
     state_class: total_increasing
     device_class: energy
@@ -90,7 +90,8 @@ sensor:
     filters:
       - throttle: ${sensor_throttle}
   - platform: integration
-    name: "Total Energy"
+    name: "Total energy"
+    id: total_energy
     sensor: power
     time_unit: h
     restore: true
