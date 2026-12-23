@@ -24,6 +24,7 @@ api:
 ota:
   - platform: esphome
     id: ota_esphome
+    encryption:
 
 # Disable UART logging
 logger:
